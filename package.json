@@ -1,0 +1,27 @@
+{
+  "name": "manual-chunks-issue",
+  "version": "0.0.0",
+  "author": "alex <liuhlightning@qq.com>",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "element-plus": "^2.10.4",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "5.8.3",
+    "vite": "^7.0.6",
+    "vue-tsc": "^3.0.4"
+  },
+  "engines": {
+    "node": "^20"
+  },
+  "packageManager": "yarn@1.22.19"
+}
